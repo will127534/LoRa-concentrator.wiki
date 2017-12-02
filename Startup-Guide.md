@@ -1,5 +1,6 @@
 This startup guide will guide you through how to use util_pkt_logger from Semtech  
 I'll assume you know how to boot & connect to your Raspberry Pi.  
+The following guide is base on 2017-11-29-raspbian-stretch-lite  
 
 After connected to RPI, first setup interface by:  
 `sudo raspi-config`   
