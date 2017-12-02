@@ -2,7 +2,10 @@ This startup guide will guide you through how to use util_pkt_logger from Semtec
 I'll assume you know how to boot & connect to your Raspberry Pi.  
 The following guide is base on 2017-11-29-raspbian-stretch-lite  
 
-After connected to RPI, first setup interface by:  
+After connected to RPI, first update the software by:  
+`sudo apt-get update`  
+`sudo apt-get upgrade`  
+Then setup interface by:  
 `sudo raspi-config`   
 Then enable uart(no console output) and spi device.  
 You can follow this animation.  
