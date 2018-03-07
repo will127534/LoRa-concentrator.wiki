@@ -5,8 +5,9 @@ The following guide is base on 2017-11-29-raspbian-stretch-lite
 
 First clone packet_forwarder from Semtech:  
 `git clone https://github.com/Lora-net/packet_forwarder.git`  
-
+Make sure that ./lora_gateway from startup guide is under the same folder.
 Then compile it by  
+`cd ./packet_forwarder`
 `make`  
 
 After compiled the files, go to ./lora_pkt_fwd  
