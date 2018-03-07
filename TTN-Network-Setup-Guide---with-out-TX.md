@@ -21,7 +21,12 @@ Next thing is to choose your frequency plan, go to [https://github.com/TheThings
 And last is to modified a bit, 
 First, Since there is no LBT, close it by changing `"enable": true,` to `"enable": false,` under `"lbt_cfg": {`  
 Second, If you are not going to use TX (which means that OTAA and Downlink will not work), set `"tx_enable": true,` to `"tx_enable": false,`  
+Which looks like this:  
+![https://imgur.com/rcTS1V7](https://imgur.com/rcTS1V7.jpg)  
 Last, since there is a GPS module on-board, add `"gps_tty_path": "/dev/ttyAMA0",` under `"gateway_conf"`
+![https://imgur.com/KA6dAih](https://imgur.com/KA6dAih.jpg)
+
+
 
 Finally, start the program by `./lora_pkt_fwd`
 
