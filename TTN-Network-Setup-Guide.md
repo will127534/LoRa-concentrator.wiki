@@ -21,10 +21,11 @@ And last is to modified a bit,
 First, Since there is no LBT, close it by changing `"enable": true,` to `"enable": false,` under `"lbt_cfg": {`  
 Which looks like this:  
 ![https://i.imgur.com/XV6Vqs3g.png](https://i.imgur.com/XV6Vqs3g.png)  
-Last, since there is a GPS module on-board, add `"gps_tty_path": "/dev/ttyAMA0",` under `"gateway_conf"`
+Last, since there is a GPS module on-board, add `"gps_tty_path": "/dev/ttyAMA0",` under `"gateway_conf"`  
+![https://imgur.com/KA6dAih](https://imgur.com/KA6dAih.jpg)
 
 Finally, start the program by `./lora_pkt_fwd`  
-![https://imgur.com/KA6dAih](https://imgur.com/KA6dAih.jpg)
+![https://i.imgur.com/fu4ZgXB.png](https://i.imgur.com/fu4ZgXB.png)
 
 Now you can see your LoRa Gateway on The Things Network Console!
 ![https://i.imgur.com/gJSfB26.png](https://i.imgur.com/gJSfB26.png)
