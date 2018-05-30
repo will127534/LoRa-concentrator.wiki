@@ -41,4 +41,5 @@ It should look like this.
   
 And here you are! 
 
+To Setup The Things Network Gateway, please continue to [Setup TTN Gateway](https://github.com/will127534/LoRa-concentrator/wiki/TTN-Network-Setup-Guide/)
 
