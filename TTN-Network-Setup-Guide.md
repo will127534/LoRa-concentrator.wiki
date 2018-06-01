@@ -6,7 +6,7 @@ First clone packet_forwarder from Semtech:
 `git clone https://github.com/Lora-net/packet_forwarder.git`  
 Make sure that ./lora_gateway from startup guide is under the same folder.
 Then compile it by  
-`cd ./packet_forwarder`
+`cd ./packet_forwarder`  
 `make`  
 
 After compiled the files, go to ./lora_pkt_fwd  
@@ -17,11 +17,12 @@ It will also output the ID which generated from eth MAC address, this is the add
 
 Next thing is to choose your frequency plan, go to [https://github.com/TheThingsNetwork/gateway-conf](https://github.com/TheThingsNetwork/gateway-conf) then download the corresponding json file.  
 
-And last is to modified a bit, 
+And last is to modified a bit,  
 First, Since there is no LBT, close it by changing `"enable": true,` to `"enable": false,` under `"lbt_cfg": {`  
 Which looks like this:  
 ![https://i.imgur.com/XV6Vqs3g.png](https://i.imgur.com/XV6Vqs3g.png)  
-Last, since there is a GPS module on-board, add `"gps_tty_path": "/dev/ttyAMA0",` under `"gateway_conf"`  
+Last, since there is a GPS module on-board, add `"gps_tty_path": "/dev/serial0",` under `"gateway_conf"`  
+remember to add a comma after pervious line.  
 ![https://imgur.com/KA6dAih](https://imgur.com/KA6dAih.jpg)
 
 Finally, start the program by `./lora_pkt_fwd`  
