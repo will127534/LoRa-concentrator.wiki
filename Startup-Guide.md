@@ -22,7 +22,7 @@ Then compile the project by:
 `cd ./lora_gateway/  `  
 `make`  
 
-The setup is complete here, the steps below is how to start the gateway, which needs to go through every time.
+The setup is complete here, the steps below is how to start the gateway, **which needs to go through every time powering up the gateway**.
 
 Start gateway by:  
 `./reset_lgw.sh start`  
